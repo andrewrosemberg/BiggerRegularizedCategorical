@@ -331,7 +331,7 @@ The decision criterion is:
   `jaxrl/normalizer.py`, `jaxrl/agent/update.py`.
 - Current runtime estimate: `agent_reports/section7_85object_scaling_20260522.md`.
 - Existing mjlab reference project:
-  `/storage/home/hcoda1/9/arosemberg3/scratch/in-hand-rotation-mjlab`.
+  `<scratch>/scratch/in-hand-rotation-mjlab`.
 - Existing mjlab multi-object reference:
   `src/in_hand_rotation_mjlab/tasks/hand_cube/hand_cube_env_cfg.py`.
 - Existing mjlab raycast/PointNet reference:

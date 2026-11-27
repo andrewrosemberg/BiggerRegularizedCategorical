@@ -5,5 +5,4 @@ agent_reports/
 .venv_mjlab_check/
 __pycache__/
 checkpoints/
-.claude/
 *.out

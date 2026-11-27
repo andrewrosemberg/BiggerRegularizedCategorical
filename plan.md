@@ -496,7 +496,7 @@ inputs to the policy.
 The trained policy conditioner uses the 64D encoder feature $h$, not the
 prediction heads. Current checkpoint:
 
-`/storage/scratch1/9/arosemberg3/BiggerRegularizedCategorical/checkpoints/phase6c/raycast_pointnet_v1`
+`<scratch>/BiggerRegularizedCategorical/checkpoints/phase6c/raycast_pointnet_v1`
 
 Final held-out metrics for this checkpoint:
 
@@ -579,7 +579,7 @@ simulator object pose directly, its results must be labeled privileged.
 
 Current mesh checkpoint:
 
-`/storage/scratch1/9/arosemberg3/BiggerRegularizedCategorical/checkpoints/phase6c/mesh_pointnet_v1`
+`<scratch>/BiggerRegularizedCategorical/checkpoints/phase6c/mesh_pointnet_v1`
 
 Final held-out metrics for this checkpoint:
 
